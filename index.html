@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Accomplis des missions, gagne des points et échange-les contre des récompenses.">
+  <title>TaskWin — Missions & récompenses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">★ TaskWin</a>
+    <span class="tag">Missions • Points • Récompenses</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">TON ESPACE DE MISSIONS</p>
+        <h1>Chaque défi te fait avancer.</h1>
+        <p>Choisis une mission, accomplis-la et gagne des points.</p>
+      </div>
+      <div class="score-card">
+        <span>Mon solde</span>
+        <strong id="points">0</strong>
+        <small>points disponibles</small>
+      </div>
+    </section>
+
+    <section class="section-head">
+      <div><p class="eyebrow">À FAIRE</p><h2>Les missions</h2></div>
+      <span id="progressText" class="muted">0 mission terminée</span>
+    </section>
+    <section id="taskList" class="grid"></section>
+
+    <section class="redeem">
+      <div>
+        <p class="eyebrow">UTILISE TES POINTS</p>
+        <h2>Récompenses</h2>
+        <p class="muted">Dans cette démo, l'échange est simulé sur cet appareil.</p>
+      </div>
+      <div id="rewardList" class="reward-list"></div>
+    </section>
+
+    <section class="notice">
+      <strong>À savoir :</strong> ceci est une démonstration. Les points sont enregistrés
+      uniquement dans le navigateur utilisé. Ils ne sont ni de l'argent ni transférables.
+      N'envoie jamais de pièce d'identité, mot de passe ou information bancaire pour une mission.
+    </section>
+    <button id="reset" class="reset">Réinitialiser la démonstration</button>
+  </main>
+  <footer>TaskWin — Exemple de projet éducatif</footer>
+  <script src="app.js"></script>
+</body>
+</html>
